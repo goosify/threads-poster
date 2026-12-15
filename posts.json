@@ -11419,7 +11419,9 @@
   "id": 2610,
   "at": "2026-12-14T21:15:00-07:00",
   "text": "🪿 post got zero engagement? make the next post anyway.",
-  "status": "pending"
+  "status": "posted",
+  "threads_id": "17915699262597306",
+  "posted_at": "2026-12-15T04:19:06.488123+00:00"
  },
  {
   "id": 2611,
